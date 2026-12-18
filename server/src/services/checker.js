@@ -20,7 +20,7 @@ async function check_monitor(mon) {
     result = {
       status: "down",
       resp_time_ms: Date.now() - start,
-      error: err.name === "Timeout Error" ? "Timed out after 10s" : (err.cause?.code || err.message),
+      err: err.name === "Timeout Error" ? "Timed out after 10s" : (err.cause?.code || err.message),
     };
   }
 

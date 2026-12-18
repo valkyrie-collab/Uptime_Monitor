@@ -9,6 +9,6 @@ const mongoose_check_schema = new mongoose.Schema({
 });
 
 mongoose_check_schema.index({monitor: 1, checked_at: -1});//
-mongoose_check_schema.index({checked_at: 1}, {exp_secs: 2 * 24 * 60 * 60}) //auto delete after 2days,
+mongoose_check_schema.index({checked_at: 1}, {expireAfterSeconds: 2 * 24 * 60 * 60}) //auto delete after 2days,
 
 module.exports = mongoose.model("CheckResult", mongoose_check_schema);
