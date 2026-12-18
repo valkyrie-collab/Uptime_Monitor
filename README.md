@@ -1,4 +1,4 @@
-# UptimePulse – MERN Stack Website & API Monitor
+# Uptime Monitor – MERN Stack Website & API Monitor
 
 **UptimePulse** is a full-stack website and API uptime monitoring application built with the **MERN stack** (MongoDB, Express.js, React.js, Node.js). It allows users to register endpoints, configure periodic background health checks, trigger manual checks on demand, and inspect 24-hour uptime metrics and check history logs.
 
