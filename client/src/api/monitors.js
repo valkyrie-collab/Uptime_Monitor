@@ -1,5 +1,10 @@
 import axios from 'axios';
-const api = axios.create({ baseURL: '/api' });
+const rawBaseUrl = (import.meta.env.VITE_API_URL || '').trim().replace(/\/+$/, '');
+const baseURL = rawBaseUrl
+  ? (rawBaseUrl.endsWith('/api') ? rawBaseUrl : `${rawBaseUrl}/api`)
+  : '/api';
+
+const api = axios.create({ baseURL });
 
 export const getMonitors = () => api.get('/monitors').then(r => r.data);
 export const getMonitor = (id) => api.get(`/monitors/${id}`).then(r => r.data);
