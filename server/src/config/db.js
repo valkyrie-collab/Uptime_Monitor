@@ -1,7 +1,7 @@
-const { loadEnvFile } = require("node:process");
-const path = require("node:path");
+// const { loadEnvFile } = require("node:process");
+// const path = require("node:path");
 
-loadEnvFile(path.resolve(__dirname, "../../.env")); //going back two dir back from current dir
+// loadEnvFile(path.resolve(__dirname, "../../.env")); //going back two dir back from current dir
 
 const mongoose = require('mongoose');
 const mongo_url = process.env.MONGO_URL;
